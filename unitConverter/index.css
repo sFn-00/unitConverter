@@ -1,0 +1,75 @@
+body {
+    margin: 0;
+    text-align: center;
+    width:550px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.header{
+    display: flex;
+    background-color: #6943FF;
+    height:285px;
+    padding-top: 30px;
+    flex-direction: column;
+    align-items: center;
+}
+.converter-header{
+    font-weight: 800;
+    font-size: 26px;
+    color: #ffff;
+    margin: 0 50px;
+}
+
+.convert-input{
+    width: 117px;
+    height: 83px;
+    margin-top: 30px;
+    border: solid 2px #B295FF;
+    background-color: #6943FF;
+    color: #FFFFFF;
+    font-weight: 800;
+    font-size: 58px;
+    text-align: center;
+}
+.btn-convert{
+    margin-top: 25px;
+    padding: 10px 28px;
+    border-radius: 5px;
+    font-weight: 500;
+    font-size: 16px;
+    border: none;
+}
+
+.content{
+    background-color: #1F2937;
+    height: 420px;
+    padding-top: 30px;
+}
+.content ul{
+     padding-left: 0;
+    margin-left: 0;
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    align-items: center;
+    
+}
+
+li {
+   
+    width: 500px;
+    height: 100px;
+    background-color: #273549;
+    margin-bottom: 23px;
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+li h2{
+    color: #CCC1FF;
+    font-size: 20px;
+    font-weight: 600;
+}
+
